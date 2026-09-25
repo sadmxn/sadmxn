@@ -1,5 +1,5 @@
 # Hi 👋 I’m Sadman  
-**Electronics Engineering student @ Simon Fraser University**  
+**Third Year Electronics Engineering Student @ Simon Fraser University**  
 
 ## 🎯 What I’m working on  .  
 - BeagleY-AI
