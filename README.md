@@ -2,15 +2,13 @@
 **Electronics Engineering student @ Simon Fraser University**  
 
 ## 🎯 What I’m working on  .  
-- Understanding Python Libraries
-- Altium Certification
-
+- BeagleY-AI
+- Custom PCB to convert Analog Signal to Digital Signal in Altium
+  
 ## 🛠 Tech Stack  
-**Hardware & Embedded:** Arduino, FPGA (VHDL)
+**Hardware & Embedded:** Arduino, FPGA, BeagleY-AI
 
-**Software & Tools:** C++, MATLAB, Git, Linux (WSL), VS Code, Quartus, ModelSim 
-
-**Misc:** Soldering/Assembly, LTSpice
+**Languages & Tools:** C/C++, Python, MATLAB, Git, Linux (WSL, Ubuntu and Debian), Altium, Quartus, ModelSim, SolidWorks
 
 ## 🚀 Featured Projects  
 ### [VisiHelmet](https://www.sfu.ca/fas/news-events/news/2024/12/first-year-engineering-students-develop-innovative-solutions-for.html)  
